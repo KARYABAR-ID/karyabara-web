@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090a0c">
+  <meta name="description" content="KaryaBara — Karyanya Anak Banjarnegara.">
+  <title>KARYABARA — Karyanya Anak Banjarnegara</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <div class="noise" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="wordmark" href="#" aria-label="KaryaBara, beranda">KB<span>.</span></a>
+    <div class="header-right">
+      <span class="location-label">BANJARNEGARA, INDONESIA</span>
+      <button class="theme-toggle glass-control" id="themeToggle" type="button"
+              aria-label="Aktifkan tema terang" aria-pressed="false">
+        <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"></circle>
+          <path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path>
+        </svg>
+        <svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M20.2 15.1A8.5 8.5 0 0 1 8.9 3.8 8.6 8.6 0 1 0 20.2 15.1Z"></path>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <p class="eyebrow"><span class="status-dot"></span> INDEPENDENT IDEAS · MADE WITH PURPOSE</p>
+      <h1 id="hero-title">KARYABARA</h1>
+      <p class="tagline">Karyanya Anak Banjarnegara</p>
+      <p class="intro">Berawal dari gagasan. Tumbuh menjadi karya.</p>
+      <a class="discover-link glass-control" href="#about">
+        <span>Kenali kami</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"></path></svg>
+      </a>
+    </section>
+
+    <section class="about" id="about" aria-label="Tentang KaryaBara">
+      <span class="about-index">01 / THE BEGINNING</span>
+      <p>Ruang untuk ide, karya, dan kemungkinan yang lebih besar.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>© <span id="year">2027</span> KARYABARA</span>
+    <span>BUILT FROM BANJARNEGARA.</span>
+  </footer>
+  <div class="theme-toast" id="themeToast" role="status" aria-live="polite"></div>
+</body>
+</html>
